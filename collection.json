@@ -1,0 +1,12 @@
+{
+  "01 / How a search engine finds a page": "A search engine builds an inverted index. For each word, the index records the documents and positions where it appears. A phrase search checks whether the positions are adjacent.",
+  "02 / Rarer words, better matches": "In information retrieval, TF-IDF gives less weight to words that appear in many documents. A search engine compares the query with each document using cosine similarity.",
+  "03 / Teaching a machine to read": "Machine learning can identify the language of a sentence. One simple model counts character pairs, learns a profile for each language and scores new text against the profiles.",
+  "04 / Learning from mistakes": "A neural network learns by adjusting weights. During training, backpropagation sends the prediction error through the network. A small learning rate makes each adjustment smaller.",
+  "05 / Mining a block": "Each block holds a list of transactions and a hash of the previous block. A miner repeatedly changes a number until the new hash meets the proof of work target.",
+  "06 / Engines on the railway": "A steam engine converts heat into motion. The museum displays a working model of an engine used to pull trains through the hills.",
+  "07 / The campus library": "Students search the library catalogue by title, author or subject. The library has a new collection of books on machine learning and information retrieval.",
+  "08 / दिल्ली की सैर": "दिल्ली की पुरानी गलियों में किताबों की कई दुकानें हैं। शाम को हम नई दिल्ली से घर लौटे।",
+  "09 / Weather from past observations": "A weather station logs temperature and rainfall every hour. A machine can use these measurements for learning to predict tomorrow's rainfall.",
+  "10 / The shape of a query": "A single word can match any document containing it. Phrase search uses word order. An inverted index keeps the positions needed for these queries."
+}
